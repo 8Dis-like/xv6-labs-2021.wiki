@@ -1,0 +1,1 @@
+This repository contains my implementations of the lab assignments from MIT’s 6.S081: Operating System Engineering (Fall 2021), using the xv6 teaching operating system — a minimalist Unix-like kernel developed for educational purposes.
